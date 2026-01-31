@@ -1,16 +1,3 @@
-# Table of Contents
-
-1. [Project Structure](#project-structure)
-2. [Main Project Modules](#main-project-modules)
-3. [Key Entities and Terms](#key-entities-and-terms)
-4. [Constraints](#constraints)
-5. [Code Requirements](#code-requirements)
-6. [Response Format](#response-format)
-7. [Typical Tasks](#typical-tasks)
-8. [Verification Actions](#verification-actions)
-
----
-
 # Project Structure
 
 The project is an API testing example for the OTUS AI-Dev-Tools course with a modular architecture divided into functional components.
